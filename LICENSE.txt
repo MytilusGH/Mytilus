@@ -1,0 +1,43 @@
+Mytilus for Grasshopper - End User License Agreement
+
+Copyright (c) 2026 Niccolò Dambrosio ("ElMagico23"). All rights reserved.
+
+1. Grant. You may install and use Mytilus for free, on any number of
+computers you own or control, for personal, academic and commercial
+work, including work you are paid for.
+
+2. Your files. You own everything you make with Mytilus. You may share
+Grasshopper definitions that use Mytilus components. Whoever opens them
+needs their own copy of Mytilus to run those components.
+
+3. What you may not do. You may not sell, rent, sublicense or redistribute
+Mytilus or any part of it, or reverse engineer, decompile or disassemble
+it, except where the law allows this despite this clause. Please share
+the link to the official page instead of the files.
+
+4. Credit. Mytilus and its components stay credited to ElMagico23. Do not
+remove or change the credit.
+
+5. AI components. The AI components (Athena, Circe, Poseidon, Tiresias)
+work with your own Anthropic API key. You are responsible for the key,
+for the costs Anthropic charges you, and for following Anthropic's
+terms. You decide what is sent: check the Payload before you press Run.
+Content the AI generates may be wrong; check it before you rely on it.
+
+6. No warranty. Mytilus is provided "as is", without warranty of any kind.
+Use it at your own risk. Back up your work before using it.
+
+7. Limitation of liability. To the extent the law allows, the author is not
+liable for any loss or damage arising from the use of Mytilus,
+including lost data, lost time or costs of the AI service.
+
+8. Future versions. Later versions may come with different terms, including
+paid features. The terms you accepted for a version you already have do
+not change retroactively.
+
+9. Termination. If you break these terms, your license ends. Delete your
+copies.
+
+10. Independent project. Mytilus is a personal project of its author, made
+on his own time. It is not affiliated with, endorsed by or a product
+of any employer or institution.
