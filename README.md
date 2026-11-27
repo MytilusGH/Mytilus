@@ -1,0 +1,13 @@
+# Mytilus for Grasshopper
+
+**by ElMagico23 (Niccolò Dambrosio)**
+
+*Flex your mussel and shape your shell.*
+
+Mytilus is a plugin for Grasshopper in Rhino 8: geometry, mesh and canvas tools for everyday work, optional AI components, and a few surprises. Free.
+
+**Coming 9 December 2026.** Rhino 8 for Windows.
+
+## License
+
+Free to use, including in commercial work. Please do not resell or redistribute it. See [LICENSE.txt](LICENSE.txt) for the full text.
