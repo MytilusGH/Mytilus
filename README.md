@@ -8,6 +8,8 @@ Mytilus is a plugin for Grasshopper in Rhino 8: geometry, mesh and canvas tools 
 
 ![GraphMapper+ in action](docs/graphmapper.gif)
 
+![Mesh Brush Live in action](docs/meshbrush.gif)
+
 **Coming 9 December 2026.** Rhino 8 for Windows.
 
 ## Credits
