@@ -1,6 +1,6 @@
 # Mytilus for Grasshopper
 
-**by ElMagico23 (Niccolò Dambrosio)**
+**by ElMagico23**
 
 *Flex your mussel and shape your shell.*
 
