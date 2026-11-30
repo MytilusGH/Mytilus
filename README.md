@@ -64,7 +64,7 @@ I'm Nico, a computational designer and architect by training, based in Portland.
 Sound effects and music from Pixabay, used under the Pixabay Content License:
 - Universfield: "Man Scream", "Man Scream 04", "Man Fear Scream"
 - PaulYudin: "Epic - Epic Music"
-- and other Pixabay contributors
+- JesusChristIsGod: "Army of Soldiers Battle Cry"
 
 ## License
 
