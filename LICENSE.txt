@@ -18,7 +18,7 @@ the link to the official page instead of the files.
 4. Credit. Mytilus and its components stay credited to ElMagico23. Do not
 remove or change the credit.
 
-5. AI components. The AI components (Athena, Circe, Poseidon, Tiresias)
+5. AI components. The AI components (Athena, Circe, Poseidon, Tiresias, Iris)
 work with your own Anthropic API key. You are responsible for the key,
 for the costs Anthropic charges you, and for following Anthropic's
 terms. You decide what is sent: check the Payload before you press Run.
