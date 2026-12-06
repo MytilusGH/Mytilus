@@ -4,6 +4,8 @@
 
 *Flex your mussel and shape your shell.*
 
+**[Read the user manual](https://mytilusgh.github.io/manual/)**
+
 Mytilus is a free plugin for Grasshopper in Rhino 8 for Windows. It brings AI into your definition without leaving Grasshopper: it writes script components on your canvas, explains and tidies what you have built, and turns the steps you keep repeating into components of your own. Next to it sit geometry and canvas tools for the gaps Grasshopper leaves open. The AI runs on your own Anthropic API key; the other tools need none.
 
 ![GraphMapper+ in action](docs/graphmapper.gif)
