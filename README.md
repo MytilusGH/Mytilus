@@ -52,6 +52,8 @@ Plus more mesh, tree, SubD and canvas tools in the Mytilus tabs.
 
 **Manual**: download the zip from [Releases](../../releases). Right-click the zip, Properties, tick **Unblock**, OK. Unzip it into the Grasshopper components folder (in Grasshopper: File > Special Folders > Components Folder) and restart Rhino.
 
+**Uninstall**: if you use Canvas Skin, set Apply to False or press RestoreClassic first, so the canvas goes back to the classic colours. If you forgot, reinstall Mytilus, do it, then uninstall again.
+
 ## AI components, your key and your data
 
 - You pay Anthropic directly for what you use. Create a key at console.anthropic.com and paste it once in **Cerberus**. The key is sent only to api.anthropic.com, and there is no server in between.
