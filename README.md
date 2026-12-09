@@ -18,7 +18,7 @@ Mytilus is a free plugin for Grasshopper in Rhino 8 for Windows. It brings AI in
 
 ![Athena in action](docs/athena.gif)
 
-**Coming 9 December 2026.** Rhino 8 for Windows.
+Rhino 8 for Windows.
 
 ## Requirements
 
@@ -48,7 +48,7 @@ Plus more mesh, tree, SubD and canvas tools in the Mytilus tabs.
 
 ## Install
 
-**Package Manager** (once published): in Rhino run `_PackageManager`, search for `mytilus`, install, restart Rhino.
+**Package Manager** (recommended): in Rhino run `_PackageManager`, search for `mytilus`, install, restart Rhino.
 
 **Manual**: download the zip from [Releases](../../releases). Right-click the zip, Properties, tick **Unblock**, OK. Unzip it into the Grasshopper components folder (in Grasshopper: File > Special Folders > Components Folder) and restart Rhino.
 
